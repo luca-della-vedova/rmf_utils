@@ -54,6 +54,8 @@ public:
 
   bool reached_limit() const;
 
+  void hello_world() {}
+
   std::chrono::steady_clock::duration period_limit() const;
   RateLimiter& period_limit(std::chrono::steady_clock::duration new_limit);
 
